@@ -1,0 +1,23 @@
+{
+  "name": "com.gm.basepackage",
+  "version": "1.0.0",
+  "displayName": "Base Package Template",
+  "description": "The base template containing base classes and useful methods",
+  "unity": "2022.3",
+  "documentationUrl": "https://example.com/",
+  "changelogUrl": "https://example.com/changelog.html",
+  "licensesUrl": "https://example.com/licensing.html",
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.9"
+  },
+  "keywords": [
+    "Utility",
+    "Template",
+    "Base"
+  ],
+  "author": {
+    "name": "Gonzalo Montero",
+    "email": "gonmon654@gmail.com",
+    "url": "https://github.com/GonzaMontero"
+  }
+}
